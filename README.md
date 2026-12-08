@@ -1,7 +1,7 @@
-<h1 align="center">Hi 👋, I'm Maleema Mosime</h1>
+<h1 align="center">Hi, I'm Maleema Mosime</h1>
 
 <h3 align="center">
-Performance Testing Intern | Computer Science Graduate | Golden Key Member
+Performance Testing Engineer |Certified LoadRunner Professional Developer certification| Golden Key Member
 </h3>
 
 ---
